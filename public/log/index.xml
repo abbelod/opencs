@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Log :: My New Hugo Site</title>
+    <link>http://localhost:1313/log/index.html</link>
+    <description>This is a new chapter.</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 30 Aug 2025 11:48:54 +0500</lastBuildDate>
+    <atom:link href="http://localhost:1313/log/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Gradient Descent</title>
+      <link>http://localhost:1313/log/artificial-intelligence/gradient-descent/index.html</link>
+      <pubDate>Sat, 30 Aug 2025 11:48:54 +0500</pubDate>
+      <guid>http://localhost:1313/log/artificial-intelligence/gradient-descent/index.html</guid>
+      <description>Gradient Descent Gradient Descent is one of the core optimization algorithms used to train models. It is how machines “learn”.&#xA;A machine learning model like a neural network has weights and biases and these weights and biases define what the output will be for a given input.&#xA;Initially, we give a model random values for weights and biases and then start the learning process. Model takes first input from the labeled dataset, computes the output (using randomly initialized weights and biases) and then checks how close or far the output was from the actual result. This computation of how close or far the result is from the actual answer is computed using the cost function / loss function (a formula) and the computed values is called the cost. The model then adjusts its weights and biases according to the cost so that next time it will give a better answer.</description>
+    </item>
+    <item>
+      <title>Third Day</title>
+      <link>http://localhost:1313/log/third-day/index.html</link>
+      <pubDate>Wed, 27 Aug 2025 22:33:38 +0500</pubDate>
+      <guid>http://localhost:1313/log/third-day/index.html</guid>
+      <description>3rd Day</description>
+    </item>
+    <item>
+      <title>First Day</title>
+      <link>http://localhost:1313/log/first-day/index.html</link>
+      <pubDate>Wed, 27 Aug 2025 22:33:35 +0500</pubDate>
+      <guid>http://localhost:1313/log/first-day/index.html</guid>
+      <description>This is 1st Day</description>
+    </item>
+    <item>
+      <title>Second Day</title>
+      <link>http://localhost:1313/log/second-day/index.html</link>
+      <pubDate>Wed, 27 Aug 2025 22:33:35 +0500</pubDate>
+      <guid>http://localhost:1313/log/second-day/index.html</guid>
+      <description>2nd Day</description>
+    </item>
+  </channel>
+</rss>
