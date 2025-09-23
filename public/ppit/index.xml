@@ -37,25 +37,25 @@
       <description>Organizational Models in IT/Business At the highest level, these models explain how groups of people work together in a formal way within an organization. The key factors are:&#xA;Rules → Who does what. Work distribution → How tasks are shared. Authority &amp; responsibility → Who reports to whom. 1. Bureaucratic Model Definition: An organization that is structured with clear hierarchy, formal rules, and specialized tasks. Structure: Like a tree → top-down hierarchy. Features Specialization: Tasks split into smaller roles, employees become experts.</description>
     </item>
     <item>
-      <title>3-Organisation</title>
-      <link>http://localhost:1313/ppit/organisation/index.html</link>
+      <title>3-Organization</title>
+      <link>http://localhost:1313/ppit/organization/index.html</link>
       <pubDate>Mon, 22 Sep 2025 19:01:52 +0500</pubDate>
-      <guid>http://localhost:1313/ppit/organisation/index.html</guid>
-      <description>📌 Becoming a Legal Entity 1. Types of Organizations Commercial organizations → aim for profit (e.g., software houses, IT consultancies). Public organizations → run by government (e.g., NHS, local councils). Not-for-profit → charities, professional bodies (e.g., BCS, Oxfam). 2. Sole Trader Individual runs the business. No separate legal identity → the person is the business. Easy to set up, no legal formalities. If turnover is high → must register for VAT/taxes. Risk: Unlimited liability (house, car, savings can be seized to pay debts). 📌 IT Example: A freelance software developer working alone.</description>
+      <guid>http://localhost:1313/ppit/organization/index.html</guid>
+      <description>What it means to “become a legal entity” An organization becomes a legal entity when the law treats it as a separate “person” that can own property, make contracts, sue and be sued. Why: being a legal entity separates the organization from the individuals who run it, so risk, ownership and legal responsibility can be organised and limited.&#xA;Types of organisations (and when each is appropriate) There are three broad types of organisation: commercial (aim to make profit), public (run or funded by government to provide public services) and not-for-profit (charities or associations that reinvest surplus to pursue a social purpose). Why: the legal structure you choose should match the organisation’s goals — commercial for profit-making ventures (e.g., a software startup), public for services like a national health service, and not-for-profit for charities or professional associations.</description>
     </item>
     <item>
       <title>2-Profession and Professional Practices</title>
       <link>http://localhost:1313/ppit/profession-and-professional-practices/index.html</link>
       <pubDate>Mon, 22 Sep 2025 17:38:13 +0500</pubDate>
       <guid>http://localhost:1313/ppit/profession-and-professional-practices/index.html</guid>
-      <description>🌐 Nature of Profession Professional A professional is someone who puts the organization’s interest before personal convenience. They are reliable: work is done competently, conscientiously, and regardless of personal situation. Professionals are trusted because of their standards, accountability, and ethics. 📌 Example in IT: A software engineer who finds a security vulnerability but reports it to the organization instead of ignoring it, even if fixing it will make their workload heavier.</description>
+      <description>🌍 Nature of Profession and Professional Bodies in IT ✅ What does it mean to be a professional? A professional is not just someone who is skilled. It is someone who puts the organization’s interest above their own convenience within reasonable limits. This means if something is hard or time-consuming, they still do it correctly instead of cutting corners, because the quality of work and trust matter more than personal comfort. Professionals can be relied upon to complete their tasks competently and conscientiously, regardless of difficulties or circumstances. This is what separates professionals from amateurs.</description>
     </item>
     <item>
       <title>1-Intro</title>
       <link>http://localhost:1313/ppit/intro/index.html</link>
       <pubDate>Mon, 22 Sep 2025 16:31:47 +0500</pubDate>
       <guid>http://localhost:1313/ppit/intro/index.html</guid>
-      <description>1. What is LAW? Definition: Law is a set of rules enforced by authority that regulate behavior in a society.&#xA;Variation: Laws differ across countries and even within regions of the same country.&#xA;Example: Divorce laws in Pakistan are based on Islamic principles, while in the U.S. they’re based on state civil law. Example: Sale of alcohol is legal in England, restricted in Saudi Arabia. In IT context:&#xA;Laws regulate data protection, privacy, intellectual property, and computer misuse. Example: GDPR (General Data Protection Regulation) in the EU sets strict rules on how IT professionals handle user data. Legal Systems Countries have different systems of courts and procedures. Example: U.S. follows a common law + constitution-based system; France follows civil law with written codes. Appeals: Different countries have different procedures for appealing court decisions. Jurisdiction Definition: The geographical area where a legal system applies. Example: In the U.K., Scotland and Northern Ireland have different legal systems from England and Wales. Important in IT because cybercrimes often cross jurisdictions (e.g., a hacker in one country targeting victims in another). ✅ Practice Questions</description>
+      <description>The LAW What is law? Law is a set of rules that a society enforces so people and organisations know what behaviour is allowed and what is forbidden. Why: without enforceable rules, people and businesses couldn’t predict each other’s behaviour, property and rights would be insecure, and conflicts would be harder to resolve.&#xA;Laws differ between countries. Different countries write different rules because they have different histories, cultures, religions, economic conditions, and political systems. Why: local values and priorities shape what is legal (for example, what counts as a crime or what businesses may do).</description>
     </item>
   </channel>
 </rss>

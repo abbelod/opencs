@@ -2,6 +2,7 @@
 date = '2025-09-22T20:36:04+05:00'
 draft = false
 title = '6-Investment Appraisal'
+math = true
 +++
 
 Excellent — this is a **big chunk** on *Investment Decisions, Time Value of Money, and Discounted Cash Flow (DCF)*. Let me carefully expand it step by step so you can understand **concepts, calculations, applications, and pitfalls**, then I’ll quiz you at the end.
