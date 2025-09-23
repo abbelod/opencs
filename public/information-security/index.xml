@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Information Security :: My New Hugo Site</title>
+    <link>http://localhost:1313/information-security/index.html</link>
+    <description>This is a new chapter.</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 07 Sep 2025 13:32:04 +0500</lastBuildDate>
+    <atom:link href="http://localhost:1313/information-security/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>6-Modern Symmetric Ciphers</title>
+      <link>http://localhost:1313/information-security/modern-symmetric-ciphers/index.html</link>
+      <pubDate>Sun, 07 Sep 2025 13:32:04 +0500</pubDate>
+      <guid>http://localhost:1313/information-security/modern-symmetric-ciphers/index.html</guid>
+      <description>Strength Of a Cipher A strong cipher is one that completely obscures the statistical properties of the original message&#xA;In 1945, Shannon suggested that a cipher must have two properties&#xA;Diffusion Confusion Confusion means that each character of the ciphertext should depend on several parts of the key, obscuring the connection between the two&#xA;This property makes it difficult to find key from ciphertext. If a single bit in key is changed, values of most or all bits in ciphertext will be affected.</description>
+    </item>
+    <item>
+      <title>5-Cryptanalysis Techniques</title>
+      <link>http://localhost:1313/information-security/cryptanalysis-techniques/index.html</link>
+      <pubDate>Wed, 03 Sep 2025 23:00:11 +0500</pubDate>
+      <guid>http://localhost:1313/information-security/cryptanalysis-techniques/index.html</guid>
+      <description>For large key spaces, brute forcing is possible but not practical&#xA;Cryptanalysis is the process of trying to work out the encryption key from a given ciphertext.&#xA;This type of attack exploits the characteristics of the algorithm to attempt to deduce a specific plaintext or key Attacker will analyze the ciphertext using different statistical tests- they must have prior knowledge of the nature of plaintext (plain English, photo, exe file etc). Frequency Analysis This technique is based on the fact that, in any given piece of text, certain letters and combinations of letters occur with varying frequencies. For instance, given a section of English language, letters E, T, A and O are most common while letter Z, Q and X are not as frequently used.&#xA;When trying to decrypt a cipher text based on a substitution cipher, we can use frequency analysis to help identify the most recurring letters in the cipher text and hence make hypothesis of what these letters have been encoded as.&#xA;For instance, If, in our ciphertext the character with most frequency is Z we can assume that E was encoded as Z because E occurs most frequently in English language.</description>
+    </item>
+    <item>
+      <title>4-Classical Ciphers</title>
+      <link>http://localhost:1313/information-security/classical-ciphers/index.html</link>
+      <pubDate>Wed, 03 Sep 2025 22:23:15 +0500</pubDate>
+      <guid>http://localhost:1313/information-security/classical-ciphers/index.html</guid>
+      <description>Caesar Cipher In Caesar Cipher, characters are substituted according to the key. If key is 1 A will be substituded with B, B will be subsituted with C, … Z will be subsituded with A. If key is 10 A will be substituted with K. The substitutions are done using the formula c = (a + k) mod 26 where a is original character that is substituted with c, k is key.</description>
+    </item>
+    <item>
+      <title>3-Cryptography</title>
+      <link>http://localhost:1313/information-security/cryptography/index.html</link>
+      <pubDate>Tue, 02 Sep 2025 20:15:31 +0500</pubDate>
+      <guid>http://localhost:1313/information-security/cryptography/index.html</guid>
+      <description>Cryptography Cryptography is the science of securing communication by using mathematical methods to encode and decode information, protecting it from unauthorized access and ensuring its integrity and authenticity. It transforms readable data (plaintext) into an unintelligible form (ciphertext) through encryption and then converts it back using a secret key through decryption.&#xA;Related Fields Cryptanalysis: Deals with breaking secret messages Cryptology: Science that studies both; making secret messages and breaking secret messages Kerckhoffs’ Principle The security of a system should not rely on the secrecy of the algorithm. In other words, a cryptosystem should be secure even if everything about it is public except the secret key.</description>
+    </item>
+    <item>
+      <title>2-Security Design Principles</title>
+      <link>http://localhost:1313/information-security/security-design-principles/index.html</link>
+      <pubDate>Tue, 02 Sep 2025 14:11:36 +0500</pubDate>
+      <guid>http://localhost:1313/information-security/security-design-principles/index.html</guid>
+      <description>Security Design Principles and Security Planning Least Privilege Always provide the bare minimum privilege to a program or user to function properly. If they do not require access/premissions of some data to function then do not grant it to them.&#xA;Temporary elevation of privilege should be relinquished immediately&#xA;There should be granularity of privileges&#xA;Advantage Abuse of privilege is restricted Damage caused by compromised user or application is reduced Separation of Privilege The access to a resource should be divided across multiple users or components to prevent a single entity from having enough control to compromise a system or Multiple conditions need to be met in order to gain access to a given process or object For example, two persons required to sign a cheque , password login + OTP verification to perform banking transaction</description>
+    </item>
+    <item>
+      <title>1-Introduction</title>
+      <link>http://localhost:1313/information-security/introduction/index.html</link>
+      <pubDate>Tue, 02 Sep 2025 13:12:23 +0500</pubDate>
+      <guid>http://localhost:1313/information-security/introduction/index.html</guid>
+      <description>Information Security The protection of information and associated elements like systems and hardware that store and transmit that information.&#xA;IS also includes information security management, data security and network security.&#xA;Primary goal of studying IS is to identify security and privacy issues in various aspects of computing and designing systems that are more protective of security and privacy.&#xA;CIA Triad In context of computers, security generally means three things:&#xA;Confidentialty Integrity Availability A computing system is said to be secure if it has all three properties</description>
+    </item>
+  </channel>
+</rss>

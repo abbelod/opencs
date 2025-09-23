@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en-us" dir="ltr" itemscope itemtype="http://schema.org/Article" data-r-output-format="html">
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="height=device-height, width=device-width, initial-scale=1.0, minimum-scale=1.0">
+    <meta name="generator" content="Hugo 0.148.2">
+    <meta name="generator" content="Relearn 8.0.0+9803d5122ebb3276acea823f476e9eb44f607862">
+    <meta name="description" content="Cryptography Cryptography is the science of securing communication by using mathematical methods to encode and decode information, protecting it from unauthorized access and ensuring its integrity and authenticity. It transforms readable data (plaintext) into an unintelligible form (ciphertext) through encryption and then converts it back using a secret key through decryption.
+Related Fields Cryptanalysis: Deals with breaking secret messages Cryptology: Science that studies both; making secret messages and breaking secret messages Kerckhoffs’ Principle The security of a system should not rely on the secrecy of the algorithm. In other words, a cryptosystem should be secure even if everything about it is public except the secret key.">
+    <meta name="author" content="">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="3-Cryptography :: My New Hugo Site">
+    <meta name="twitter:description" content="Cryptography Cryptography is the science of securing communication by using mathematical methods to encode and decode information, protecting it from unauthorized access and ensuring its integrity and authenticity. It transforms readable data (plaintext) into an unintelligible form (ciphertext) through encryption and then converts it back using a secret key through decryption.
+Related Fields Cryptanalysis: Deals with breaking secret messages Cryptology: Science that studies both; making secret messages and breaking secret messages Kerckhoffs’ Principle The security of a system should not rely on the secrecy of the algorithm. In other words, a cryptosystem should be secure even if everything about it is public except the secret key.">
+    <meta property="og:url" content="http://localhost:1313/information-security/cryptography/index.html">
+    <meta property="og:site_name" content="My New Hugo Site">
+    <meta property="og:title" content="3-Cryptography :: My New Hugo Site">
+    <meta property="og:description" content="Cryptography Cryptography is the science of securing communication by using mathematical methods to encode and decode information, protecting it from unauthorized access and ensuring its integrity and authenticity. It transforms readable data (plaintext) into an unintelligible form (ciphertext) through encryption and then converts it back using a secret key through decryption.
+Related Fields Cryptanalysis: Deals with breaking secret messages Cryptology: Science that studies both; making secret messages and breaking secret messages Kerckhoffs’ Principle The security of a system should not rely on the secrecy of the algorithm. In other words, a cryptosystem should be secure even if everything about it is public except the secret key.">
+    <meta property="og:locale" content="en_us">
+    <meta property="og:type" content="article">
+    <meta property="article:section" content="Information Security">
+    <meta property="article:published_time" content="2025-09-02T20:15:31+05:00">
+    <meta property="article:modified_time" content="2025-09-02T20:15:31+05:00">
+    <meta itemprop="name" content="3-Cryptography :: My New Hugo Site">
+    <meta itemprop="description" content="Cryptography Cryptography is the science of securing communication by using mathematical methods to encode and decode information, protecting it from unauthorized access and ensuring its integrity and authenticity. It transforms readable data (plaintext) into an unintelligible form (ciphertext) through encryption and then converts it back using a secret key through decryption.
+Related Fields Cryptanalysis: Deals with breaking secret messages Cryptology: Science that studies both; making secret messages and breaking secret messages Kerckhoffs’ Principle The security of a system should not rely on the secrecy of the algorithm. In other words, a cryptosystem should be secure even if everything about it is public except the secret key.">
+    <meta itemprop="datePublished" content="2025-09-02T20:15:31+05:00">
+    <meta itemprop="dateModified" content="2025-09-02T20:15:31+05:00">
+    <meta itemprop="wordCount" content="305">
+    <title>3-Cryptography :: My New Hugo Site</title>
+    <link href="/css/auto-complete/auto-complete.min.css?1758586556" rel="stylesheet">
+    <script src="/js/auto-complete/auto-complete.min.js?1758586556" defer></script>
+    <script src="/js/search-lunr.js?1758586556" defer></script>
+    <script src="/js/search.js?1758586556" defer></script>
+    <script>
+      window.relearn = window.relearn || {};
+      window.relearn.index_js_url="/searchindex.en.js?1758586556";
+    </script>
+    <script src="/js/lunr/lunr.min.js?1758586556" defer></script>
+    <script src="/js/lunr/lunr.stemmer.support.min.js?1758586556" defer></script>
+    <script src="/js/lunr/lunr.multi.min.js?1758586556" defer></script>
+    <script src="/js/lunr/lunr.en.min.js?1758586556" defer></script>
+    <script>
+      window.relearn = window.relearn || {};
+      window.relearn.contentLangs=['en'];
+    </script>
+    <link href="/fonts/fontawesome/css/fontawesome-all.min.css?1758586556" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/fonts/fontawesome/css/fontawesome-all.min.css?1758586556" rel="stylesheet"></noscript>
+    <link href="/css/perfect-scrollbar/perfect-scrollbar.min.css?1758586556" rel="stylesheet">
+    <link href="/css/theme.css?1758586556" rel="stylesheet">
+    <link href="/css/format-html.css?1758586556" rel="stylesheet" id="R-format-style">
+    <script>
+      window.relearn = window.relearn || {};
+      // configuration
+      window.relearn.min = ``;
+      window.relearn.path='\/information-security\/cryptography\/index.html';
+      window.relearn.relBasePath='..\/..';
+      window.relearn.relBaseUri='..\/..';
+      window.relearn.absBaseUri='http:\/\/localhost:1313';
+      window.relearn.disableAnchorCopy=false;
+      window.relearn.disableAnchorScrolling=false;
+      window.relearn.disableInlineCopyToClipboard=false;
+      window.relearn.enableBlockCodeWrap=true;
+      // legal
+      window.relearn.getItem = (s,n) => {return s.getItem(n)};
+      window.relearn.setItem = (s,n,v) => {return s.setItem(n,v)};
+      window.relearn.removeItem = (s,n) => {return s.removeItem(n)};
+      // translations
+      window.T_Copy_to_clipboard = `Copy to clipboard`;
+      window.T_Copied_to_clipboard = `Copied to clipboard!`;
+      window.T_Copy_link_to_clipboard = `Copy link to clipboard`;
+      window.T_Link_copied_to_clipboard = `Copied link to clipboard!`;
+      window.T_Reset_view = `Reset view`;
+      window.T_View_reset = `View reset!`;
+      window.T_No_results_found = `No results found for "{0}"`;
+      window.T_N_results_found = `{1} results found for "{0}"`;
+      // variant stuff
+      window.relearn.themevariants = [ 'auto' ];
+      window.relearn.customvariantname = "my-custom-variant";
+      window.relearn.changeVariant = function(variant) {
+        var oldVariant = document.documentElement.dataset.rThemeVariant;
+        window.relearn.setItem(window.localStorage, window.relearn.absBaseUri + "/variant", variant);
+        document.documentElement.dataset.rThemeVariant = variant;
+        if (oldVariant != variant) {
+          document.dispatchEvent( new CustomEvent('themeVariantLoaded', { detail: { variant, oldVariant } }) );
+          window.relearn.markVariant();
+        }
+      }
+      window.relearn.markVariant = function() {
+        var variant = window.relearn.getItem(window.localStorage, window.relearn.absBaseUri + "/variant");
+        document.querySelectorAll(".R-variantswitcher select").forEach((select) => {select.value = variant;});
+      }
+      window.relearn.initVariant = function() {
+        var variant = window.relearn.getItem(window.localStorage, window.relearn.absBaseUri + "/variant") ?? "";
+        if( variant == window.relearn.customvariantname ){
+        }else if( !variant || !window.relearn.themevariants.includes(variant) ){
+          variant = window.relearn.themevariants[0];
+          window.relearn.setItem(window.localStorage, window.relearn.absBaseUri + "/variant", variant);
+        }
+        document.documentElement.dataset.rThemeVariant = variant;
+      }
+      window.relearn.initVariant();
+      window.relearn.markVariant();
+    </script>
+  </head>
+  <body class="mobile-support html" data-url="/information-security/cryptography/index.html">
+    <div id="R-body" class="default-animation">
+      <div id="R-body-overlay"></div>
+      <nav id="R-topbar">
+        <div class="topbar-wrapper">
+          <div class="topbar-sidebar-divider"></div>
+          <div class="topbar-area topbar-area-start" data-area="start">
+            <div class="topbar-button topbar-button-sidebar" data-content-empty="disable" data-width-s="show" data-width-m="hide" data-width-l="hide"><button class="topbar-control" onclick="toggleNav()" type="button" title="Menu (CTRL&#43;ALT&#43;n)"><i class="fa-fw fas fa-bars"></i></button>
+            </div>
+            <div class="topbar-button topbar-button-toc" data-content-empty="hide" data-width-s="show" data-width-m="show" data-width-l="show"><button class="topbar-control" onclick="toggleTopbarFlyout(this)" type="button" title="Table of Contents (CTRL&#43;ALT&#43;t)"><i class="fa-fw fas fa-list-alt"></i></button>
+              <div class="topbar-content">
+                <div class="topbar-content-wrapper">
+<nav class="TableOfContents">
+  <ul>
+    <li><a href="#cryptography">Cryptography</a>
+      <ul>
+        <li><a href="#related-fields">Related Fields</a></li>
+        <li><a href="#kerckhoffs-principle">Kerckhoffs&rsquo; Principle</a></li>
+        <li><a href="#types-of-cryptography">Types of Cryptography</a></li>
+        <li><a href="#confusion-and-diffusion">Confusion and Diffusion</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+                </div>
+              </div>
+            </div>
+          </div>
+          <ol class="topbar-breadcrumbs breadcrumbs highlightable" itemscope itemtype="http://schema.org/BreadcrumbList"><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><a itemprop="item" href="/index.html"><span itemprop="name">My New Hugo Site</span></a><meta itemprop="position" content="1">&nbsp;>&nbsp;</li><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><a itemprop="item" href="/information-security/index.html"><span itemprop="name">Information Security</span></a><meta itemprop="position" content="2">&nbsp;>&nbsp;</li><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><span itemprop="name">3-Cryptography</span><meta itemprop="position" content="3"></li>
+          </ol>
+          <div class="topbar-area topbar-area-end" data-area="end">
+            <div class="topbar-button topbar-button-prev" data-content-empty="disable" data-width-s="show" data-width-m="show" data-width-l="show"><a class="topbar-control" href="/information-security/classical-ciphers/index.html" title="4-Classical Ciphers (🡐)"><i class="fa-fw fas fa-chevron-left"></i></a>
+            </div>
+            <div class="topbar-button topbar-button-next" data-content-empty="disable" data-width-s="show" data-width-m="show" data-width-l="show"><a class="topbar-control" href="/information-security/security-design-principles/index.html" title="2-Security Design Principles (🡒)"><i class="fa-fw fas fa-chevron-right"></i></a>
+            </div>
+            <div class="topbar-button topbar-button-more" data-content-empty="hide" data-width-s="show" data-width-m="show" data-width-l="show"><button class="topbar-control" onclick="toggleTopbarFlyout(this)" type="button" title="More"><i class="fa-fw fas fa-ellipsis-v"></i></button>
+              <div class="topbar-content">
+                <div class="topbar-content-wrapper">
+                  <div class="topbar-area topbar-area-more" data-area="more">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+      <div id="R-main-overlay"></div>
+      <main id="R-body-inner" class="highlightable information-security" tabindex="-1">
+        <div class="flex-block-wrapper">
+<article class="default">
+  <header class="headline">
+  </header>
+
+<h1 id="3-cryptography">3-Cryptography</h1>
+
+<h2 id="cryptography">Cryptography</h2>
+<p>Cryptography is the science of securing communication by using mathematical methods to encode and decode information, protecting it from unauthorized access and ensuring its integrity and authenticity.
+It transforms readable data (plaintext) into an unintelligible form (ciphertext) through encryption and then converts it back using a secret key through decryption.</p>
+<h3 id="related-fields">Related Fields</h3>
+<ul>
+<li>Cryptanalysis: Deals with breaking secret messages</li>
+<li>Cryptology: Science that studies both; making secret messages and breaking secret messages</li>
+</ul>
+<h3 id="kerckhoffs-principle">Kerckhoffs&rsquo; Principle</h3>
+<p>The security of a system should not rely on the secrecy of the algorithm.
+In other words, a cryptosystem should be secure even if everything about it is public except the secret key.</p>
+<h3 id="types-of-cryptography">Types of Cryptography</h3>
+<ul>
+<li>
+<h4 id="symmetric-cryptography">Symmetric Cryptography</h4>
+</li>
+</ul>
+<p>In this type of cryptography, the same key is used for both encryption and decryption of messages (both sender and recipient use the same key)
+Also known as conventional or single key cryptography.</p>
+<p>Cons:</p>
+<ul>
+<li>
+<p>no mechanism of sharing the key secretly</p>
+</li>
+<li>
+<p>have to manage separate keys for each pair of users, otherwise impersonation is possible</p>
+</li>
+<li>
+<h4 id="asymmetric-cryptography">Asymmetric Cryptography</h4>
+</li>
+</ul>
+<p>In this type, different key is used for encryption and decryption. One key is public while the other key is kept private.</p>
+<h3 id="confusion-and-diffusion">Confusion and Diffusion</h3>
+<p>Confusion and Diffusion are two key properties for building strong encryption algorithms. They work together to make it difficult for an attacker to deduce the key or plaintext from the ciphertext</p>
+<p>Confusion refers to making the relationship between the cihertext and plaintext as complex and obscure as possible.
+An attacker should not be able to figure out how changes in the key affect the ciphertext.
+It is usually achieved through substitution operations.</p>
+<p>Diffusion refers to spreading the influence of one plaintext bit over many ciphertext bits.
+A small change in the plaintext should cause a large, unpredictable change in the ciphertext (avalanche effect).
+It is usually achieved through permutation and mixing operations.</p>
+
+  <footer class="footline">
+              <i class='fa-fw fas fa-calendar'></i> Sep 2, 2025
+  </footer>
+</article>
+        </div>
+      </main>
+    </div>
+    <aside id="R-sidebar" class="default-animation">
+      <div id="R-header-topbar" class="default-animation"></div>
+      <div id="R-header-wrapper" class="default-animation">
+        <div id="R-header" class="default-animation">
+          <a id="R-logo" class="R-default" href="/index.html">
+            <div class="logo-title">My New Hugo Site</div>
+          </a>
+        </div>
+        <search><form action="/search/index.html" method="get">
+          <div class="searchbox default-animation">
+            <button class="search-detail" type="submit" title="Search (CTRL+ALT+f)"><i class="fas fa-search"></i></button>
+            <label class="a11y-only" for="R-search-by">Search</label>
+            <input data-search-input id="R-search-by" name="search-by" class="search-by" type="search" placeholder="Search...">
+            <button class="search-clear" type="button" data-search-clear="" title="Clear search"><i class="fas fa-times" title="Clear search"></i></button>
+          </div>
+        </form></search>
+      </div>
+      <div id="R-homelinks" class="default-animation homelinks">
+        <div class="R-menu-divider default-animation">
+          <hr class="padding">
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-homelinks">
+          <ul class="space collapsible-menu">
+            <li class="" data-nav-id="/index.html"><a class="padding" href="/index.html"><i class="fa-fw fas fa-home"></i> Home</a></li>
+          </ul>
+        </div>
+        <div class="R-menu-divider default-animation">
+          <hr class="padding">
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-headercontrols">
+          <ul class="">
+          </ul>
+        </div>
+        <div class="R-menu-divider default-animation">
+          <hr class="padding">
+        </div>
+      </div>
+      <div id="R-content-wrapper" class="highlightable">
+        <div class="R-sidebarmenu R-shortcutmenu-main">
+          <ul class="enlarge morespace collapsible-menu">
+            <li class="" data-nav-id="/ppit/index.html"><a class="padding" href="/ppit/index.html">PPIT</a><ul id="R-subsections-0ab0d974b37d9de79a30afa82cdfb8ba" class="collapsible-menu"></ul></li>
+            <li class="parent " data-nav-id="/information-security/index.html"><a class="padding" href="/information-security/index.html">Information Security</a><ul id="R-subsections-a256e8d90bead33862e94a1975bea3fb" class="collapsible-menu">
+            <li class="" data-nav-id="/information-security/modern-symmetric-ciphers/index.html"><a class="padding" href="/information-security/modern-symmetric-ciphers/index.html">6-Modern Symmetric Ciphers</a></li>
+            <li class="" data-nav-id="/information-security/cryptanalysis-techniques/index.html"><a class="padding" href="/information-security/cryptanalysis-techniques/index.html">5-Cryptanalysis Techniques</a></li>
+            <li class="" data-nav-id="/information-security/classical-ciphers/index.html"><a class="padding" href="/information-security/classical-ciphers/index.html">4-Classical Ciphers</a></li>
+            <li class="active " data-nav-id="/information-security/cryptography/index.html"><a class="padding" href="/information-security/cryptography/index.html">3-Cryptography</a></li>
+            <li class="" data-nav-id="/information-security/security-design-principles/index.html"><a class="padding" href="/information-security/security-design-principles/index.html">2-Security Design Principles</a></li>
+            <li class="" data-nav-id="/information-security/introduction/index.html"><a class="padding" href="/information-security/introduction/index.html">1-Introduction</a></li></ul></li>
+            <li class="" data-nav-id="/theory-of-automata/index.html"><a class="padding" href="/theory-of-automata/index.html">Theory of Automata</a><ul id="R-subsections-a307a98305833c80fab558aef6824171" class="collapsible-menu"></ul></li>
+            <li class="" data-nav-id="/log/index.html"><a class="padding" href="/log/index.html">Log</a><ul id="R-subsections-23c22f75c84b98545748a65894702014" class="collapsible-menu"></ul></li>
+          </ul>
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-shortcuts">
+          <ul class="space collapsible-menu">
+          </ul>
+        </div>
+        <div id="R-footer-margin"></div>
+        <div class="R-menu-divider default-animation">
+          <hr class="padding">
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-footercontrols">
+          <ul class="">
+          </ul>
+        </div>
+<div id="R-footer"><p>Built with <a href="https://github.com/McShelby/hugo-theme-relearn" title="love"><i class="fas fa-heart"></i></a> by <a href="https://gohugo.io/">Hugo</a></p></div>
+      </div>
+    </aside>
+    <script>
+      window.MathJax = Object.assign( window.MathJax || {}, {
+        tex: {
+          inlineMath:  [['\\(', '\\)'], ['$',  '$']],  
+          displayMath: [['\\[', '\\]'], ['$$', '$$']], 
+        },
+        options: {
+          enableMenu: false 
+        }
+      }, JSON.parse("{}") );
+    </script>
+    <script id="MathJax-script" async src="/js/mathjax/tex-mml-chtml.js?1758586556"></script>
+    <script src="/js/clipboard/clipboard.min.js?1758586556" defer></script>
+    <script src="/js/perfect-scrollbar/perfect-scrollbar.min.js?1758586556" defer></script>
+    <script src="/js/theme.js?1758586556" defer></script>
+  </body>
+</html>

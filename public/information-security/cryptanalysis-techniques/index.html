@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en-us" dir="ltr" itemscope itemtype="http://schema.org/Article" data-r-output-format="html">
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="height=device-height, width=device-width, initial-scale=1.0, minimum-scale=1.0">
+    <meta name="generator" content="Hugo 0.148.2">
+    <meta name="generator" content="Relearn 8.0.0+9803d5122ebb3276acea823f476e9eb44f607862">
+    <meta name="description" content="For large key spaces, brute forcing is possible but not practical
+Cryptanalysis is the process of trying to work out the encryption key from a given ciphertext.
+This type of attack exploits the characteristics of the algorithm to attempt to deduce a specific plaintext or key Attacker will analyze the ciphertext using different statistical tests- they must have prior knowledge of the nature of plaintext (plain English, photo, exe file etc). Frequency Analysis This technique is based on the fact that, in any given piece of text, certain letters and combinations of letters occur with varying frequencies. For instance, given a section of English language, letters E, T, A and O are most common while letter Z, Q and X are not as frequently used.
+When trying to decrypt a cipher text based on a substitution cipher, we can use frequency analysis to help identify the most recurring letters in the cipher text and hence make hypothesis of what these letters have been encoded as.
+For instance, If, in our ciphertext the character with most frequency is Z we can assume that E was encoded as Z because E occurs most frequently in English language.">
+    <meta name="author" content="">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="5-Cryptanalysis Techniques :: My New Hugo Site">
+    <meta name="twitter:description" content="For large key spaces, brute forcing is possible but not practical
+Cryptanalysis is the process of trying to work out the encryption key from a given ciphertext.
+This type of attack exploits the characteristics of the algorithm to attempt to deduce a specific plaintext or key Attacker will analyze the ciphertext using different statistical tests- they must have prior knowledge of the nature of plaintext (plain English, photo, exe file etc). Frequency Analysis This technique is based on the fact that, in any given piece of text, certain letters and combinations of letters occur with varying frequencies. For instance, given a section of English language, letters E, T, A and O are most common while letter Z, Q and X are not as frequently used.
+When trying to decrypt a cipher text based on a substitution cipher, we can use frequency analysis to help identify the most recurring letters in the cipher text and hence make hypothesis of what these letters have been encoded as.
+For instance, If, in our ciphertext the character with most frequency is Z we can assume that E was encoded as Z because E occurs most frequently in English language.">
+    <meta property="og:url" content="http://localhost:1313/information-security/cryptanalysis-techniques/index.html">
+    <meta property="og:site_name" content="My New Hugo Site">
+    <meta property="og:title" content="5-Cryptanalysis Techniques :: My New Hugo Site">
+    <meta property="og:description" content="For large key spaces, brute forcing is possible but not practical
+Cryptanalysis is the process of trying to work out the encryption key from a given ciphertext.
+This type of attack exploits the characteristics of the algorithm to attempt to deduce a specific plaintext or key Attacker will analyze the ciphertext using different statistical tests- they must have prior knowledge of the nature of plaintext (plain English, photo, exe file etc). Frequency Analysis This technique is based on the fact that, in any given piece of text, certain letters and combinations of letters occur with varying frequencies. For instance, given a section of English language, letters E, T, A and O are most common while letter Z, Q and X are not as frequently used.
+When trying to decrypt a cipher text based on a substitution cipher, we can use frequency analysis to help identify the most recurring letters in the cipher text and hence make hypothesis of what these letters have been encoded as.
+For instance, If, in our ciphertext the character with most frequency is Z we can assume that E was encoded as Z because E occurs most frequently in English language.">
+    <meta property="og:locale" content="en_us">
+    <meta property="og:type" content="article">
+    <meta property="article:section" content="Information Security">
+    <meta property="article:published_time" content="2025-09-03T23:00:11+05:00">
+    <meta property="article:modified_time" content="2025-09-03T23:00:11+05:00">
+    <meta itemprop="name" content="5-Cryptanalysis Techniques :: My New Hugo Site">
+    <meta itemprop="description" content="For large key spaces, brute forcing is possible but not practical
+Cryptanalysis is the process of trying to work out the encryption key from a given ciphertext.
+This type of attack exploits the characteristics of the algorithm to attempt to deduce a specific plaintext or key Attacker will analyze the ciphertext using different statistical tests- they must have prior knowledge of the nature of plaintext (plain English, photo, exe file etc). Frequency Analysis This technique is based on the fact that, in any given piece of text, certain letters and combinations of letters occur with varying frequencies. For instance, given a section of English language, letters E, T, A and O are most common while letter Z, Q and X are not as frequently used.
+When trying to decrypt a cipher text based on a substitution cipher, we can use frequency analysis to help identify the most recurring letters in the cipher text and hence make hypothesis of what these letters have been encoded as.
+For instance, If, in our ciphertext the character with most frequency is Z we can assume that E was encoded as Z because E occurs most frequently in English language.">
+    <meta itemprop="datePublished" content="2025-09-03T23:00:11+05:00">
+    <meta itemprop="dateModified" content="2025-09-03T23:00:11+05:00">
+    <meta itemprop="wordCount" content="333">
+    <title>5-Cryptanalysis Techniques :: My New Hugo Site</title>
+    <link href="/css/auto-complete/auto-complete.min.css?1758586556" rel="stylesheet">
+    <script src="/js/auto-complete/auto-complete.min.js?1758586556" defer></script>
+    <script src="/js/search-lunr.js?1758586556" defer></script>
+    <script src="/js/search.js?1758586556" defer></script>
+    <script>
+      window.relearn = window.relearn || {};
+      window.relearn.index_js_url="/searchindex.en.js?1758586556";
+    </script>
+    <script src="/js/lunr/lunr.min.js?1758586556" defer></script>
+    <script src="/js/lunr/lunr.stemmer.support.min.js?1758586556" defer></script>
+    <script src="/js/lunr/lunr.multi.min.js?1758586556" defer></script>
+    <script src="/js/lunr/lunr.en.min.js?1758586556" defer></script>
+    <script>
+      window.relearn = window.relearn || {};
+      window.relearn.contentLangs=['en'];
+    </script>
+    <link href="/fonts/fontawesome/css/fontawesome-all.min.css?1758586556" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/fonts/fontawesome/css/fontawesome-all.min.css?1758586556" rel="stylesheet"></noscript>
+    <link href="/css/perfect-scrollbar/perfect-scrollbar.min.css?1758586556" rel="stylesheet">
+    <link href="/css/theme.css?1758586556" rel="stylesheet">
+    <link href="/css/format-html.css?1758586556" rel="stylesheet" id="R-format-style">
+    <script>
+      window.relearn = window.relearn || {};
+      // configuration
+      window.relearn.min = ``;
+      window.relearn.path='\/information-security\/cryptanalysis-techniques\/index.html';
+      window.relearn.relBasePath='..\/..';
+      window.relearn.relBaseUri='..\/..';
+      window.relearn.absBaseUri='http:\/\/localhost:1313';
+      window.relearn.disableAnchorCopy=false;
+      window.relearn.disableAnchorScrolling=false;
+      window.relearn.disableInlineCopyToClipboard=false;
+      window.relearn.enableBlockCodeWrap=true;
+      // legal
+      window.relearn.getItem = (s,n) => {return s.getItem(n)};
+      window.relearn.setItem = (s,n,v) => {return s.setItem(n,v)};
+      window.relearn.removeItem = (s,n) => {return s.removeItem(n)};
+      // translations
+      window.T_Copy_to_clipboard = `Copy to clipboard`;
+      window.T_Copied_to_clipboard = `Copied to clipboard!`;
+      window.T_Copy_link_to_clipboard = `Copy link to clipboard`;
+      window.T_Link_copied_to_clipboard = `Copied link to clipboard!`;
+      window.T_Reset_view = `Reset view`;
+      window.T_View_reset = `View reset!`;
+      window.T_No_results_found = `No results found for "{0}"`;
+      window.T_N_results_found = `{1} results found for "{0}"`;
+      // variant stuff
+      window.relearn.themevariants = [ 'auto' ];
+      window.relearn.customvariantname = "my-custom-variant";
+      window.relearn.changeVariant = function(variant) {
+        var oldVariant = document.documentElement.dataset.rThemeVariant;
+        window.relearn.setItem(window.localStorage, window.relearn.absBaseUri + "/variant", variant);
+        document.documentElement.dataset.rThemeVariant = variant;
+        if (oldVariant != variant) {
+          document.dispatchEvent( new CustomEvent('themeVariantLoaded', { detail: { variant, oldVariant } }) );
+          window.relearn.markVariant();
+        }
+      }
+      window.relearn.markVariant = function() {
+        var variant = window.relearn.getItem(window.localStorage, window.relearn.absBaseUri + "/variant");
+        document.querySelectorAll(".R-variantswitcher select").forEach((select) => {select.value = variant;});
+      }
+      window.relearn.initVariant = function() {
+        var variant = window.relearn.getItem(window.localStorage, window.relearn.absBaseUri + "/variant") ?? "";
+        if( variant == window.relearn.customvariantname ){
+        }else if( !variant || !window.relearn.themevariants.includes(variant) ){
+          variant = window.relearn.themevariants[0];
+          window.relearn.setItem(window.localStorage, window.relearn.absBaseUri + "/variant", variant);
+        }
+        document.documentElement.dataset.rThemeVariant = variant;
+      }
+      window.relearn.initVariant();
+      window.relearn.markVariant();
+    </script>
+  </head>
+  <body class="mobile-support html" data-url="/information-security/cryptanalysis-techniques/index.html">
+    <div id="R-body" class="default-animation">
+      <div id="R-body-overlay"></div>
+      <nav id="R-topbar">
+        <div class="topbar-wrapper">
+          <div class="topbar-sidebar-divider"></div>
+          <div class="topbar-area topbar-area-start" data-area="start">
+            <div class="topbar-button topbar-button-sidebar" data-content-empty="disable" data-width-s="show" data-width-m="hide" data-width-l="hide"><button class="topbar-control" onclick="toggleNav()" type="button" title="Menu (CTRL&#43;ALT&#43;n)"><i class="fa-fw fas fa-bars"></i></button>
+            </div>
+            <div class="topbar-button topbar-button-toc" data-content-empty="hide" data-width-s="show" data-width-m="show" data-width-l="show"><button class="topbar-control" onclick="toggleTopbarFlyout(this)" type="button" title="Table of Contents (CTRL&#43;ALT&#43;t)"><i class="fa-fw fas fa-list-alt"></i></button>
+              <div class="topbar-content">
+                <div class="topbar-content-wrapper">
+<nav class="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#frequency-analysis">Frequency Analysis</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+                </div>
+              </div>
+            </div>
+          </div>
+          <ol class="topbar-breadcrumbs breadcrumbs highlightable" itemscope itemtype="http://schema.org/BreadcrumbList"><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><a itemprop="item" href="/index.html"><span itemprop="name">My New Hugo Site</span></a><meta itemprop="position" content="1">&nbsp;>&nbsp;</li><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><a itemprop="item" href="/information-security/index.html"><span itemprop="name">Information Security</span></a><meta itemprop="position" content="2">&nbsp;>&nbsp;</li><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><span itemprop="name">5-Cryptanalysis Techniques</span><meta itemprop="position" content="3"></li>
+          </ol>
+          <div class="topbar-area topbar-area-end" data-area="end">
+            <div class="topbar-button topbar-button-prev" data-content-empty="disable" data-width-s="show" data-width-m="show" data-width-l="show"><a class="topbar-control" href="/information-security/modern-symmetric-ciphers/index.html" title="6-Modern Symmetric Ciphers (🡐)"><i class="fa-fw fas fa-chevron-left"></i></a>
+            </div>
+            <div class="topbar-button topbar-button-next" data-content-empty="disable" data-width-s="show" data-width-m="show" data-width-l="show"><a class="topbar-control" href="/information-security/classical-ciphers/index.html" title="4-Classical Ciphers (🡒)"><i class="fa-fw fas fa-chevron-right"></i></a>
+            </div>
+            <div class="topbar-button topbar-button-more" data-content-empty="hide" data-width-s="show" data-width-m="show" data-width-l="show"><button class="topbar-control" onclick="toggleTopbarFlyout(this)" type="button" title="More"><i class="fa-fw fas fa-ellipsis-v"></i></button>
+              <div class="topbar-content">
+                <div class="topbar-content-wrapper">
+                  <div class="topbar-area topbar-area-more" data-area="more">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+      <div id="R-main-overlay"></div>
+      <main id="R-body-inner" class="highlightable information-security" tabindex="-1">
+        <div class="flex-block-wrapper">
+<article class="default">
+  <header class="headline">
+  </header>
+
+<h1 id="5-cryptanalysis-techniques">5-Cryptanalysis Techniques</h1>
+
+<p>For large key spaces, brute forcing is possible but not practical</p>
+<p><strong>Cryptanalysis</strong> is the process of trying to work out the encryption key from a given ciphertext.</p>
+<ul>
+<li>This type of attack exploits the characteristics of the algorithm to attempt to deduce a specific plaintext or key</li>
+<li>Attacker will analyze the ciphertext using different statistical tests- they must have prior knowledge of the nature of plaintext (plain English, photo, exe file etc).</li>
+</ul>
+<h3 id="frequency-analysis">Frequency Analysis</h3>
+<p>This technique is based on the fact that, in any given piece of text, certain letters and combinations of letters occur with varying frequencies. For instance, given a section of English language, letters E, T, A and O are most common while letter Z, Q and X are not as frequently used.<br>
+When trying to decrypt a cipher text based on a substitution cipher, we can use frequency analysis to help identify the most recurring letters in the cipher text and hence make hypothesis of what these letters have been encoded as.<br>
+For instance, If, in our ciphertext the character with most frequency is Z we can assume that E was encoded as Z because E occurs most frequently in English language.</p>
+<p>We can also find frequency of group of letters (di-grams and tri-grams) and map them to commonly occuring group of letters like an, in, the etc.</p>
+<h4 id="guessing-the-key-length-in-vigenere-cipher">Guessing the Key Length in Vigenere Cipher</h4>
+<p>We can guess the key length in Vigenere Cipher by observing the cyphertext for repeated string.
+The distance between repititions is expected to be a multiple of key length</p>
+<p>After key length is guessed, we can use frequency analysis by breaking ciphertext into n sections and doing frequency analysis on each section.</p>
+<p>For Example, if ciphertext is AKJDLSJFLFNSKJDBKJAD and key length is 3 we can break ciphertext into 3 sections as
+AKJ DLS JFL , &hellip; ,  JAD and do frequency analysis on each section</p>
+<p>But what happens if the key length is equal or longer than the length of cipher text? This technique fails</p>
+
+  <footer class="footline">
+              <i class='fa-fw fas fa-calendar'></i> Sep 3, 2025
+  </footer>
+</article>
+        </div>
+      </main>
+    </div>
+    <aside id="R-sidebar" class="default-animation">
+      <div id="R-header-topbar" class="default-animation"></div>
+      <div id="R-header-wrapper" class="default-animation">
+        <div id="R-header" class="default-animation">
+          <a id="R-logo" class="R-default" href="/index.html">
+            <div class="logo-title">My New Hugo Site</div>
+          </a>
+        </div>
+        <search><form action="/search/index.html" method="get">
+          <div class="searchbox default-animation">
+            <button class="search-detail" type="submit" title="Search (CTRL+ALT+f)"><i class="fas fa-search"></i></button>
+            <label class="a11y-only" for="R-search-by">Search</label>
+            <input data-search-input id="R-search-by" name="search-by" class="search-by" type="search" placeholder="Search...">
+            <button class="search-clear" type="button" data-search-clear="" title="Clear search"><i class="fas fa-times" title="Clear search"></i></button>
+          </div>
+        </form></search>
+      </div>
+      <div id="R-homelinks" class="default-animation homelinks">
+        <div class="R-menu-divider default-animation">
+          <hr class="padding">
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-homelinks">
+          <ul class="space collapsible-menu">
+            <li class="" data-nav-id="/index.html"><a class="padding" href="/index.html"><i class="fa-fw fas fa-home"></i> Home</a></li>
+          </ul>
+        </div>
+        <div class="R-menu-divider default-animation">
+          <hr class="padding">
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-headercontrols">
+          <ul class="">
+          </ul>
+        </div>
+        <div class="R-menu-divider default-animation">
+          <hr class="padding">
+        </div>
+      </div>
+      <div id="R-content-wrapper" class="highlightable">
+        <div class="R-sidebarmenu R-shortcutmenu-main">
+          <ul class="enlarge morespace collapsible-menu">
+            <li class="" data-nav-id="/ppit/index.html"><a class="padding" href="/ppit/index.html">PPIT</a><ul id="R-subsections-0ab0d974b37d9de79a30afa82cdfb8ba" class="collapsible-menu"></ul></li>
+            <li class="parent " data-nav-id="/information-security/index.html"><a class="padding" href="/information-security/index.html">Information Security</a><ul id="R-subsections-a256e8d90bead33862e94a1975bea3fb" class="collapsible-menu">
+            <li class="" data-nav-id="/information-security/modern-symmetric-ciphers/index.html"><a class="padding" href="/information-security/modern-symmetric-ciphers/index.html">6-Modern Symmetric Ciphers</a></li>
+            <li class="active " data-nav-id="/information-security/cryptanalysis-techniques/index.html"><a class="padding" href="/information-security/cryptanalysis-techniques/index.html">5-Cryptanalysis Techniques</a></li>
+            <li class="" data-nav-id="/information-security/classical-ciphers/index.html"><a class="padding" href="/information-security/classical-ciphers/index.html">4-Classical Ciphers</a></li>
+            <li class="" data-nav-id="/information-security/cryptography/index.html"><a class="padding" href="/information-security/cryptography/index.html">3-Cryptography</a></li>
+            <li class="" data-nav-id="/information-security/security-design-principles/index.html"><a class="padding" href="/information-security/security-design-principles/index.html">2-Security Design Principles</a></li>
+            <li class="" data-nav-id="/information-security/introduction/index.html"><a class="padding" href="/information-security/introduction/index.html">1-Introduction</a></li></ul></li>
+            <li class="" data-nav-id="/theory-of-automata/index.html"><a class="padding" href="/theory-of-automata/index.html">Theory of Automata</a><ul id="R-subsections-a307a98305833c80fab558aef6824171" class="collapsible-menu"></ul></li>
+            <li class="" data-nav-id="/log/index.html"><a class="padding" href="/log/index.html">Log</a><ul id="R-subsections-23c22f75c84b98545748a65894702014" class="collapsible-menu"></ul></li>
+          </ul>
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-shortcuts">
+          <ul class="space collapsible-menu">
+          </ul>
+        </div>
+        <div id="R-footer-margin"></div>
+        <div class="R-menu-divider default-animation">
+          <hr class="padding">
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-footercontrols">
+          <ul class="">
+          </ul>
+        </div>
+<div id="R-footer"><p>Built with <a href="https://github.com/McShelby/hugo-theme-relearn" title="love"><i class="fas fa-heart"></i></a> by <a href="https://gohugo.io/">Hugo</a></p></div>
+      </div>
+    </aside>
+    <script src="/js/clipboard/clipboard.min.js?1758586556" defer></script>
+    <script src="/js/perfect-scrollbar/perfect-scrollbar.min.js?1758586556" defer></script>
+    <script src="/js/theme.js?1758586556" defer></script>
+  </body>
+</html>

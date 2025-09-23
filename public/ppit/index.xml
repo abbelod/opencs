@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PPIT :: My New Hugo Site</title>
+    <link>http://localhost:1313/ppit/index.html</link>
+    <description>This is a new chapter.</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 22 Sep 2025 22:22:27 +0500</lastBuildDate>
+    <atom:link href="http://localhost:1313/ppit/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>7-Finance and Accounting</title>
+      <link>http://localhost:1313/ppit/finance-and-accounting/index.html</link>
+      <pubDate>Mon, 22 Sep 2025 22:22:27 +0500</pubDate>
+      <guid>http://localhost:1313/ppit/finance-and-accounting/index.html</guid>
+      <description>📖 DISCLOSURE REQUIREMENTS Annual Report An annual report is a formal document that big companies (especially public corporations) must prepare every year.&#xA;Public corporation = a company whose shares can be bought by anyone on the stock exchange. Shareholders = people who own shares (small ownership pieces) in the company. 👉 The annual report shows:&#xA;what the company did during the year, how much money it made or lost, and its financial health. Why? Because shareholders want to know:</description>
+    </item>
+    <item>
+      <title>6-Investment Appraisal</title>
+      <link>http://localhost:1313/ppit/investment-appraisal/index.html</link>
+      <pubDate>Mon, 22 Sep 2025 20:36:04 +0500</pubDate>
+      <guid>http://localhost:1313/ppit/investment-appraisal/index.html</guid>
+      <description>Excellent — this is a big chunk on Investment Decisions, Time Value of Money, and Discounted Cash Flow (DCF). Let me carefully expand it step by step so you can understand concepts, calculations, applications, and pitfalls, then I’ll quiz you at the end.&#xA;📌 Investment Decisions and DCF 1. Introduction Successful companies are always exploring new proposals (projects, products, expansions).&#xA;Problem: Not every proposal is equally good — management must compare and choose.</description>
+    </item>
+    <item>
+      <title>5-Financing a Startup Company</title>
+      <link>http://localhost:1313/ppit/financing-a-startup-company/index.html</link>
+      <pubDate>Mon, 22 Sep 2025 20:09:36 +0500</pubDate>
+      <guid>http://localhost:1313/ppit/financing-a-startup-company/index.html</guid>
+      <description>Why Capital Is Needed Capital Simply means money or valuable things that can be used to start or grow a business. Example: If you want to start a food stall, the money you use to buy a stove, ingredients, and rent space is your capital. 👉 Businesses need capital because:&#xA;Customers usually pay after you provide the product or service, not before. Owners still need to buy materials and pay living expenses in the meantime. For bigger projects (like building a software product), you need even more capital because money is going out long before money comes in. Examples of where cash is needed Salaries – wages for employees. Rent, heating, lighting – costs of running an office. Equipment, consumables – computers, internet, stationery, etc. Marketing and advertising – to attract customers. Miscellaneous – small everyday things (travel costs, printer ink, paper). Interest on loan – extra money you must pay to the bank if you borrowed. Business Plan A business plan is like a roadmap for your company. It explains your idea to potential funders (like banks or investors) to convince them that your plan is realistic.</description>
+    </item>
+    <item>
+      <title>4-Structures and Management of Organisation</title>
+      <link>http://localhost:1313/ppit/structures-and-management-of-organisation/index.html</link>
+      <pubDate>Mon, 22 Sep 2025 19:37:06 +0500</pubDate>
+      <guid>http://localhost:1313/ppit/structures-and-management-of-organisation/index.html</guid>
+      <description>Organizational Models in IT/Business At the highest level, these models explain how groups of people work together in a formal way within an organization. The key factors are:&#xA;Rules → Who does what. Work distribution → How tasks are shared. Authority &amp; responsibility → Who reports to whom. 1. Bureaucratic Model Definition: An organization that is structured with clear hierarchy, formal rules, and specialized tasks. Structure: Like a tree → top-down hierarchy. Features Specialization: Tasks split into smaller roles, employees become experts.</description>
+    </item>
+    <item>
+      <title>3-Organisation</title>
+      <link>http://localhost:1313/ppit/organisation/index.html</link>
+      <pubDate>Mon, 22 Sep 2025 19:01:52 +0500</pubDate>
+      <guid>http://localhost:1313/ppit/organisation/index.html</guid>
+      <description>📌 Becoming a Legal Entity 1. Types of Organizations Commercial organizations → aim for profit (e.g., software houses, IT consultancies). Public organizations → run by government (e.g., NHS, local councils). Not-for-profit → charities, professional bodies (e.g., BCS, Oxfam). 2. Sole Trader Individual runs the business. No separate legal identity → the person is the business. Easy to set up, no legal formalities. If turnover is high → must register for VAT/taxes. Risk: Unlimited liability (house, car, savings can be seized to pay debts). 📌 IT Example: A freelance software developer working alone.</description>
+    </item>
+    <item>
+      <title>2-Profession and Professional Practices</title>
+      <link>http://localhost:1313/ppit/profession-and-professional-practices/index.html</link>
+      <pubDate>Mon, 22 Sep 2025 17:38:13 +0500</pubDate>
+      <guid>http://localhost:1313/ppit/profession-and-professional-practices/index.html</guid>
+      <description>🌐 Nature of Profession Professional A professional is someone who puts the organization’s interest before personal convenience. They are reliable: work is done competently, conscientiously, and regardless of personal situation. Professionals are trusted because of their standards, accountability, and ethics. 📌 Example in IT: A software engineer who finds a security vulnerability but reports it to the organization instead of ignoring it, even if fixing it will make their workload heavier.</description>
+    </item>
+    <item>
+      <title>1-Intro</title>
+      <link>http://localhost:1313/ppit/intro/index.html</link>
+      <pubDate>Mon, 22 Sep 2025 16:31:47 +0500</pubDate>
+      <guid>http://localhost:1313/ppit/intro/index.html</guid>
+      <description>1. What is LAW? Definition: Law is a set of rules enforced by authority that regulate behavior in a society.&#xA;Variation: Laws differ across countries and even within regions of the same country.&#xA;Example: Divorce laws in Pakistan are based on Islamic principles, while in the U.S. they’re based on state civil law. Example: Sale of alcohol is legal in England, restricted in Saudi Arabia. In IT context:&#xA;Laws regulate data protection, privacy, intellectual property, and computer misuse. Example: GDPR (General Data Protection Regulation) in the EU sets strict rules on how IT professionals handle user data. Legal Systems Countries have different systems of courts and procedures. Example: U.S. follows a common law + constitution-based system; France follows civil law with written codes. Appeals: Different countries have different procedures for appealing court decisions. Jurisdiction Definition: The geographical area where a legal system applies. Example: In the U.K., Scotland and Northern Ireland have different legal systems from England and Wales. Important in IT because cybercrimes often cross jurisdictions (e.g., a hacker in one country targeting victims in another). ✅ Practice Questions</description>
+    </item>
+  </channel>
+</rss>

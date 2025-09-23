@@ -31,5 +31,6 @@ $\eta $ (eta) is the learning rate or step size.
 If learning rate is large, we will take larger steps towards the minima and if it is small we take small steps.
 
 
+
 ## Sources
  - [3Blue1Brown- Gradient descent, how neural networks learn | Deep Learning Chapter 2](https://www.youtube.com/watch?v=IHZwWFHWa-w&ab_channel=3Blue1Brown)
