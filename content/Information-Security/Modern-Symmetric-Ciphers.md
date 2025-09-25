@@ -145,6 +145,67 @@ This process of Circular Left Shift and Permutation Choice 2 is followed for 16 
 
 #### Feistel Round
 
+There are 16 Feistel rounds which involve a number of different operations to induce confusion and diffusion into the cyphertext.\
+Every round receives 64-bit plaintext and 48-bit transformed subkey.\
+The 64-bit plaintext is divided into two halves, Left Plaintext and Right Plaintext. Both 32-bit in size.\
+The Right half goes through a Mangler function. Mangler function involves Expansion, Key Mixing, Substitution (S-boxes), and Permutation (P=box).
 
+The Right Plaintext first goes through Expansion Permutation. In this operation, the 32-bit plaintext half is expanded into 48-bit using predefined E-box table.
 
+| 1  | 2  | 3  | 4  | 5  | 6  |
+| -- | -- | -- | -- | -- | -- |
+| 32 | 1  | 2  | 3  | 4  | 5  |
+| 4  | 5  | 6  | 7  | 8  | 9  |
+| 8  | 9  | 10 | 11 | 12 | 13 |
+| 12 | 13 | 14 | 15 | 16 | 17 |
+| 16 | 17 | 18 | 19 | 20 | 21 |
+| 20 | 21 | 22 | 23 | 24 | 25 |
+| 24 | 25 | 26 | 27 | 28 | 29 |
+| 28 | 29 | 30 | 31 | 32 | 1  |
 
+The resulting 48-bits from this E-box is then XORed with the 48-bit round subkey.\
+After XOR is done, the resulting 48-bit is divided into 8 blocks, each having 6-bits.\
+Each of the block is fed into a different S-box (S1 to S8)\
+S-Boxes are predefined lookup tables which reduce each of the 6-bit to 4-bit.
+The result after feeding 6-bit block into S-box is a 4-bit output.\
+From all the S-boxes (8), we get 8 blocks, each having 4-bits.\
+All these 8 blocks are combined to get 32-bit block as output.\
+The 32-bit block again gets permuted using a P-box table.
+
+| 1  | 2  | 3  | 4  | 5  | 6  | 7  | 8  |
+| -- | -- | -- | -- | -- | -- | -- | -- |
+| 16 | 7  | 20 | 21 | 29 | 12 | 28 | 17 |
+| 1  | 15 | 23 | 26 | 5  | 18 | 31 | 10 |
+| 2  | 8  | 24 | 14 | 32 | 27 | 3  | 9  |
+| 19 | 13 | 30 | 6  | 22 | 11 | 4  | 25 |
+
+This permutation is called Transposition. The mangler function is finished here. The block output from mangler function is XORed with the 32-bit Left Plaintext that was produced after Initial Permutation. The output after XOR serves as the Right Plaintext for next round and the initial Right Half will serve as Left Half for next round.\
+
+Li = Ri-1
+Ri = Li-1 XOR F(Ri-1, Ki)
+
+Where
+- Li-1 = The Left Half or Left Plaintext (LPT) of current round.
+- Li = The Left Half or Left Plaintext (LPT) for next round.
+- Ri-1 = The Right Half or Right Plaintext (LPT) of current round.
+- Ri = The Right Half or Right Plaintext (LPT) for next round.
+
+The Feistel round is repeated 16 times. After the last round we get two 32-bit blocks. These 32-bit left and right halves are again swapped. This step is called 32-bit Swap.\
+Finally after swap, the block undergoes Inverse Initial Permutation or Final Permutation, this is the inverse of Initial Permutation.
+
+| 1  | 2 | 3  | 4  | 5  | 6  | 7  | 8  |
+| -- | - | -- | -- | -- | -- | -- | -- |
+| 40 | 8 | 48 | 16 | 56 | 24 | 64 | 32 |
+| 39 | 7 | 47 | 15 | 55 | 23 | 63 | 31 |
+| 38 | 6 | 46 | 14 | 54 | 22 | 62 | 30 |
+| 37 | 5 | 45 | 13 | 53 | 21 | 61 | 29 |
+| 36 | 4 | 44 | 12 | 52 | 20 | 60 | 28 |
+| 35 | 3 | 43 | 11 | 51 | 19 | 59 | 27 |
+| 34 | 2 | 42 | 10 | 50 | 18 | 58 | 26 |
+| 33 | 1 | 41 | 9  | 49 | 17 | 57 | 25 |
+
+The final output from this Final Permutation is our 64-bit cyphertext.\
+
+### Decryption in DES
+
+For decryption, every step remains the same as in Encryption, the only difference is in subkeys. During decryption the subkeys are used in reverse order. For instance, if subkey 1 was used in first round during encryption, it will be used in last round during decryption. The Feistel round, Initial Permutation, Final Permutation and every other step or table remains the same.\
