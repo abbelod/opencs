@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Theory of Automata :: My New Hugo Site</title>
+    <title>Theory of Automata :: OpenCS</title>
     <link>http://localhost:1313/theory-of-automata/index.html</link>
     <description>Theory of Automata This is a theoretical branch of Computer Science that deals with abstract machines called automata. These machines help us understand what can be computed and how efficiently.&#xA;This involves designing models that take input, transition through states and produce output to solve computational problems.&#xA;You will learn about some early models of automata, their limitations and new models that evolve from early models.</description>
     <generator>Hugo</generator>
