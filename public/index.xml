@@ -6,8 +6,15 @@
     <description>This is your new home page.</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 21 Dec 2025 17:41:03 +0500</lastBuildDate>
+    <lastBuildDate>Thu, 26 Feb 2026 12:00:50 +0500</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Web Programming</title>
+      <link>http://localhost:1313/web-programming/index.html</link>
+      <pubDate>Thu, 26 Feb 2026 12:00:50 +0500</pubDate>
+      <guid>http://localhost:1313/web-programming/index.html</guid>
+      <description>This is a new chapter.</description>
+    </item>
     <item>
       <title>Machine Learning for Robotics</title>
       <link>http://localhost:1313/machine-learning-for-robotics/index.html</link>
@@ -42,6 +49,13 @@
       <pubDate>Sat, 30 Aug 2025 11:48:54 +0500</pubDate>
       <guid>http://localhost:1313/log/index.html</guid>
       <description>This is a new chapter.</description>
+    </item>
+    <item>
+      <title>CV</title>
+      <link>http://localhost:1313/cv/index.html</link>
+      <pubDate>Tue, 27 Jan 2026 15:53:32 +0500</pubDate>
+      <guid>http://localhost:1313/cv/index.html</guid>
+      <description></description>
     </item>
   </channel>
 </rss>

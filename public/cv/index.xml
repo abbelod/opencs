@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>CV :: OpenCS</title>
+    <link>http://localhost:1313/cv/index.html</link>
+    <description></description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 27 Jan 2026 15:54:25 +0500</lastBuildDate>
+    <atom:link href="http://localhost:1313/cv/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Haar_Cascade</title>
+      <link>http://localhost:1313/cv/haar_cascade/index.html</link>
+      <pubDate>Tue, 27 Jan 2026 15:54:25 +0500</pubDate>
+      <guid>http://localhost:1313/cv/haar_cascade/index.html</guid>
+      <description>✅ What is Haar Cascade? Haar Cascade is a machine learning–based object detection method used in OpenCV to detect objects like faces, eyes, smiles, etc.&#xA;It is best known for real-time face detection because it is:&#xA;Fast ⚡ Lightweight 💾 Works on low-power devices It was introduced by Viola &amp; Jones (2001).&#xA;✅ Core Idea in One Sentence Haar Cascade detects faces by checking simple black-white patterns in an image and rejecting non-faces quickly using a cascade of filters.</description>
+    </item>
+  </channel>
+</rss>

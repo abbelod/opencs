@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Web Programming :: OpenCS</title>
+    <link>http://localhost:1313/web-programming/index.html</link>
+    <description>This is a new chapter.</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 26 Feb 2026 12:00:50 +0500</lastBuildDate>
+    <atom:link href="http://localhost:1313/web-programming/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mid 1</title>
+      <link>http://localhost:1313/web-programming/mid-1/index.html</link>
+      <pubDate>Thu, 26 Feb 2026 12:00:50 +0500</pubDate>
+      <guid>http://localhost:1313/web-programming/mid-1/index.html</guid>
+      <description>🔹 1. What is HTML? HTML stands for HyperText Markup Language.&#xA;It is not a programming language&#xA;It is a markup language&#xA;Used to structure content on web pages&#xA;Uses tags&#xA;Example:&#xA;&lt;!DOCTYPE html&gt; &lt;html&gt; &lt;head&gt; &lt;title&gt;My Page&lt;/title&gt; &lt;/head&gt; &lt;body&gt; &lt;h1&gt;Hello World&lt;/h1&gt; &lt;p&gt;This is a paragraph.&lt;/p&gt; &lt;/body&gt; &lt;/html&gt;&#xD;🔹 2. Basic Structure of an HTML Document (VERY IMPORTANT FOR EXAM) &lt;!DOCTYPE html&gt; &lt;html&gt; &lt;head&gt; &lt;meta charset=&#34;UTF-8&#34;&gt; &lt;title&gt;Page Title&lt;/title&gt; &lt;/head&gt; &lt;body&gt; Content goes here &lt;/body&gt; &lt;/html&gt;&#xD;Explain Each Part: Tag Purpose &lt;!DOCTYPE html&gt; Tells browser this is HTML5 &lt;html&gt; Root element &lt;head&gt; Metadata (not visible content) &lt;title&gt; Page title (tab name) &lt;meta&gt; Character encoding, viewport, etc &lt;body&gt; Visible content 🔹 3. Common HTML Tags (Must Know) 🔸 Headings &lt;h1&gt;Largest&lt;/h1&gt; &lt;h2&gt;&lt;/h2&gt; ... &lt;h6&gt;Smallest&lt;/h6&gt;&#xD;🔸 Paragraph &lt;p&gt;This is text&lt;/p&gt;&#xD;🔸 Line Break &amp; Horizontal Line &lt;br&gt; &lt;hr&gt;&#xD;🔸 Links (Anchor Tag) &lt;a href=&#34;https://google.com&#34;&gt;Visit Google&lt;/a&gt;&#xD;Important attributes:</description>
+    </item>
+  </channel>
+</rss>

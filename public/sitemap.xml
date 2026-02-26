@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>http://localhost:1313/web-programming/index.html</loc>
+    <lastmod>2026-02-26T12:00:50+05:00</lastmod>
+  </url>
+  <url>
     <loc>http://localhost:1313/machine-learning-for-robotics/index.html</loc>
     <lastmod>2025-12-21T17:41:03+05:00</lastmod>
   </url>
@@ -19,6 +23,18 @@
   <url>
     <loc>http://localhost:1313/log/index.html</loc>
     <lastmod>2025-08-30T11:48:54+05:00</lastmod>
+  </url>
+  <url>
+    <loc>http://localhost:1313/web-programming/mid-1/index.html</loc>
+    <lastmod>2026-02-26T12:00:50+05:00</lastmod>
+  </url>
+  <url>
+    <loc>http://localhost:1313/cv/haar_cascade/index.html</loc>
+    <lastmod>2026-01-27T15:54:25+05:00</lastmod>
+  </url>
+  <url>
+    <loc>http://localhost:1313/cv/index.html</loc>
+    <lastmod>2026-01-27T15:53:32+05:00</lastmod>
   </url>
   <url>
     <loc>http://localhost:1313/machine-learning-for-robotics/decision-trees/index.html</loc>
